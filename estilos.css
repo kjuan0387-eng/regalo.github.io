@@ -1,0 +1,67 @@
+.text-border { -webkit-text-stroke:0.1px;
+-webkit-text-stroke-color:black;
+}
+
+.pagina-carta{
+ margin: 0;
+padding: 0;
+background: url(fondo-carta.jpg);
+background-size: cover;
+background-position:;
+font-family: sans-serif;
+}
+h3{
+ color:blue;
+  font-family:algerian;
+  font-size:100;
+  text-align:center; 
+}
+h4{
+ color:purple;
+  font-family:algerian;
+  font-size:70;
+  text-align:center;
+}
+gif{
+height:300;  
+width:180;   
+}
+.audio{
+}
+.btn {
+   backgrount-position:center;
+   background-image: url(boton.jpg);
+   background-size:cover;
+   padding:200px;
+  color:white;
+  font-family:algerian;
+  font-size:40;
+  border-radius:100px;  
+}
+h1{
+   color:blue;
+   font-family:algerian;
+   font-size:150;
+   text-align:center;
+  }
+h2 {
+   color:red;
+  font-family:algerian;
+  font-size:100;
+  text-align:center;
+  
+   }
+p {
+ color:red;
+  font-family:algerian;
+  font-size:100;
+  text-align:center;
+} 
+body{
+margin: 0;
+padding: 0;
+background: url(fondo.jpg);
+background-size: cover;
+background-position: center;
+font-family: sans-serif;
+}
